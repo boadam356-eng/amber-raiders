@@ -7,3 +7,4 @@
 - 2026-02-26: add pinata upload helper
 - 2026-02-26: add events for tracking
 - 2026-02-26: add .env.example
+- 2026-02-27: add CI workflow
