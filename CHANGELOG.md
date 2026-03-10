@@ -8,3 +8,4 @@
 - 2026-02-26: add events for tracking
 - 2026-02-26: add .env.example
 - 2026-02-27: add CI workflow
+- 2026-03-10: add initial project scaffold
