@@ -10,3 +10,4 @@
 - 2026-02-27: add CI workflow
 - 2026-03-10: add initial project scaffold
 - 2026-03-10: improve error handling in deploy script
+- 2026-03-13: fix mint logic edge case
