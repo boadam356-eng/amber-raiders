@@ -12,3 +12,4 @@
 - 2026-03-10: improve error handling in deploy script
 - 2026-03-13: fix mint logic edge case
 - 2026-03-13: style landing page
+- 2026-03-14: add security notes
