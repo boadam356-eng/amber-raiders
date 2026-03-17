@@ -15,3 +15,4 @@
 - 2026-03-14: add security notes
 - 2026-03-17: optimize tokenURI loop
 - 2026-03-17: wire up wallet connect
+- 2026-03-17: bump dependency versions
