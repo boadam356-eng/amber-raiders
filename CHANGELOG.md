@@ -17,3 +17,4 @@
 - 2026-03-17: wire up wallet connect
 - 2026-03-17: bump dependency versions
 - 2026-03-19: add security notes
+- 2026-03-19: add initial project scaffold
