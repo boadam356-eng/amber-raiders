@@ -18,3 +18,4 @@
 - 2026-03-17: bump dependency versions
 - 2026-03-19: add security notes
 - 2026-03-19: add initial project scaffold
+- 2026-03-21: add events for tracking
