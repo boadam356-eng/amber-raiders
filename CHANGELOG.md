@@ -20,3 +20,4 @@
 - 2026-03-19: add initial project scaffold
 - 2026-03-21: add events for tracking
 - 2026-03-21: fix royalty calculation
+- 2026-03-22: document deployment steps
