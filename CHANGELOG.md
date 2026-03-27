@@ -22,3 +22,4 @@
 - 2026-03-21: fix royalty calculation
 - 2026-03-22: document deployment steps
 - 2026-03-27: add whitelist merkle verification
+- 2026-03-27: add collection config
