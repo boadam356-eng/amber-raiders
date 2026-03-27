@@ -23,3 +23,4 @@
 - 2026-03-22: document deployment steps
 - 2026-03-27: add whitelist merkle verification
 - 2026-03-27: add collection config
+- 2026-03-27: optimize tokenURI loop
