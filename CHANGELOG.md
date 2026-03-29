@@ -24,3 +24,4 @@
 - 2026-03-27: add whitelist merkle verification
 - 2026-03-27: add collection config
 - 2026-03-27: optimize tokenURI loop
+- 2026-03-29: add .env.example
