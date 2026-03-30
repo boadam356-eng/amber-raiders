@@ -26,3 +26,4 @@
 - 2026-03-27: optimize tokenURI loop
 - 2026-03-29: add .env.example
 - 2026-03-29: fix nonce handling in mint
+- 2026-03-30: wire up wallet connect
