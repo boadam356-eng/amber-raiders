@@ -28,3 +28,4 @@
 - 2026-03-29: fix nonce handling in mint
 - 2026-03-30: wire up wallet connect
 - 2026-04-02: fix nonce handling in mint
+- 2026-04-10: fix nonce handling in mint
