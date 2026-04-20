@@ -32,3 +32,4 @@
 - 2026-04-11: reduce contract size
 - 2026-04-11: fix mint logic edge case
 - 2026-04-11: style landing page
+- 2026-04-20: improve error handling in deploy script
