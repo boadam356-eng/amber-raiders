@@ -35,3 +35,4 @@
 - 2026-04-20: improve error handling in deploy script
 - 2026-04-20: fix nonce handling in mint
 - 2026-04-20: update contract compiler
+- 2026-04-21: fix mint logic edge case
