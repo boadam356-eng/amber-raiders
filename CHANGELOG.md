@@ -36,3 +36,4 @@
 - 2026-04-20: fix nonce handling in mint
 - 2026-04-20: update contract compiler
 - 2026-04-21: fix mint logic edge case
+- 2026-04-24: add events for tracking
