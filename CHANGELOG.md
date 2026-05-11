@@ -41,3 +41,4 @@
 - 2026-04-27: optimize tokenURI loop
 - 2026-05-01: add events for tracking
 - 2026-05-01: refactor contract for gas efficiency
+- 2026-05-11: configure hardhat network
