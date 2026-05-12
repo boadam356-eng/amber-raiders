@@ -44,3 +44,4 @@
 - 2026-05-11: configure hardhat network
 - 2026-05-12: improve error handling in deploy script
 - 2026-05-12: reduce contract size
+- 2026-05-12: wire up wallet connect
