@@ -46,3 +46,4 @@
 - 2026-05-12: reduce contract size
 - 2026-05-12: wire up wallet connect
 - 2026-05-13: add opensea metadata fields
+- 2026-05-13: add initial project scaffold
