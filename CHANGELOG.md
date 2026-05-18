@@ -49,3 +49,4 @@
 - 2026-05-13: add initial project scaffold
 - 2026-05-13: add CI workflow
 - 2026-05-17: reduce contract size
+- 2026-05-18: optimize tokenURI loop
